@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.gradient-heading {
+  background: linear-gradient(290.95deg, #2663bf 5.51%, #1ecbaf 96.94%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-bg {
+  background: linear-gradient(282.46deg, #2663bf 11.63%, #62c6c0 94.38%);
+}
+
+.main-bg {
+  /* background: linear-gradient(178.57deg, #01081A 44.66%, #05253D 69.09%); */
+  background-color: #01081c;
+}
+.buy-miners-heading {
+  background: linear-gradient(306.72deg, #2569cf 26.43%, #1ecbaf 115.45%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
